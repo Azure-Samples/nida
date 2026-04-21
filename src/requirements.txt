@@ -1,5 +1,5 @@
 openai
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 azure-identity==1.19.0
 pandas
 azure-storage-blob==12.24.0
